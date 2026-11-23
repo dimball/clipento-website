@@ -226,6 +226,7 @@ p { margin: 0; text-wrap: pretty; }
 .legal-tabs { display: flex; gap: 8px; padding: 4px; border-radius: 999px; background: var(--bg); }
 .legal-tabs a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 18px; border-radius: 999px; color: var(--text2); font-size: 14px; font-weight: 600; text-decoration: none; }
 .legal-tabs a:hover { color: var(--text); background: var(--surface2); }
+.legal-tabs a[aria-current="page"] { color: var(--text); background: var(--surface2); }
 .legal-part + .legal-part { padding-top: 56px; border-top: 1px solid var(--surface); }
 
 /* Support FAQ */

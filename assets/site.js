@@ -3,7 +3,8 @@
   // Old links (App Store Connect, the app, store descriptions) point at clipento.com/#privacy and #terms.
   var hash = window.location.hash;
   if (document.body.dataset.page === 'home' && /^#(privacy|terms|p-[\w-]+|t-[\w-]+)$/.test(hash)) {
-    window.location.replace('/legal/' + hash);
+    var toTerms = /^#(terms|t-[\w-]+)$/.test(hash);
+    window.location.replace((toTerms ? '/terms/' : '/privacy/') + (/^#(privacy|terms)$/.test(hash) ? '' : hash));
     return;
   }
   if (document.body.dataset.page === 'home' && hash === '#support') {
