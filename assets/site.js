@@ -6,6 +6,10 @@
     window.location.replace('/legal/' + hash);
     return;
   }
+  if (document.body.dataset.page === 'home' && hash === '#support') {
+    window.location.replace('/support/');
+    return;
+  }
 
   // The full walkthrough on YouTube. Leave empty to hide every walkthrough link until it is public.
   var WALKTHROUGH_URL = '';

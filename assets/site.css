@@ -204,7 +204,11 @@ p { margin: 0; text-wrap: pretty; }
 
 /* Legal */
 .legal { display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-start; padding-top: 72px; padding-bottom: 120px; }
-.legal aside { flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 20px; position: sticky; top: 24px; }
+.legal aside { flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
+/* Sticky only when the contents sit beside the text; stacked, it would float over it. */
+@media (min-width: 1000px) {
+  .legal aside { position: sticky; top: 24px; max-height: calc(100vh - 48px); overflow-y: auto; }
+}
 .legal aside h1 { font-size: 56px; font-weight: 700; line-height: 1; letter-spacing: -0.03em; }
 .toc { display: flex; flex-direction: column; gap: 12px; font-size: 15px; padding-top: 12px; border-top: 1px solid var(--surface); }
 .toc a { color: var(--text2); text-decoration: none; }
@@ -224,6 +228,15 @@ p { margin: 0; text-wrap: pretty; }
 .legal-tabs a:hover { color: var(--text); background: var(--surface2); }
 .legal-part + .legal-part { padding-top: 56px; border-top: 1px solid var(--surface); }
 
+/* Support FAQ */
+.faq { display: flex; flex-direction: column; border-top: 1px solid var(--surface); }
+.faq details { border-bottom: 1px solid var(--surface); }
+.faq summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 44px; padding: 20px 0; font-family: var(--display); font-size: 20px; font-weight: 600; cursor: pointer; list-style: none; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--accent); font-size: 26px; font-weight: 500; line-height: 1; }
+.faq details[open] summary::after { content: "\2212"; }
+.faq details p { margin: 0 0 22px; font-size: 17px; line-height: 1.65; color: var(--text2); max-width: 680px; }
+
 [hidden] { display: none !important; }
 
 @media (max-width: 860px) {
@@ -233,7 +246,6 @@ p { margin: 0; text-wrap: pretty; }
   .hero-phone { width: 190px; }
   .band, .clay, .clay-split > div { padding: 48px 28px; }
   .cta { padding: 64px 24px; }
-  .legal aside { position: static; }
 }
 @media (max-width: 520px) {
   .wrap, .site-header { padding-left: 20px; padding-right: 20px; }
