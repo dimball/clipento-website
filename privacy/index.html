@@ -58,6 +58,7 @@
               <li>Email address and display name — only if you sign in, which you do to use cloud sync or to open a Teaching Pack</li>
               <li>User account identifier (Firebase Auth UID) — only if you sign in, used to recognise your account across devices and packs</li>
               <li>Video location metadata (latitude and longitude) — captured when your device records videos and stored with the video on your device. If you use cloud sync, it is also stored with the video's details in your cloud library. It is never shared with your students.</li>
+              <li>Audio fingerprints of your videos — a small summary of how loud each video's sound is over time (one number for every tenth of a second). Clipento makes it on your device so it can recognise a video if its file is moved, deleted or brought back later, and keep your bookmarks in the right place. It can't be turned back into sound or speech. It stays on your device and, if you use cloud sync, is also stored with the video's details in your cloud library. It is never shared with your students or used for analytics.</li>
               <li>Photos you choose for the Programme Scanner, and a cover image you add to a Teaching Pack — only if you use cloud sync or publish a pack. They are stored in Google Firebase Storage so they are available on your devices and, for a pack cover, to your students.</li>
               <li>Links to YouTube videos you add, with details such as the video's title and thumbnail — see <a href="#p-youtube">YouTube videos</a></li>
             </ul>
@@ -106,7 +107,7 @@
           <div class="p-section" id="p-sync">
             <h3>Cloud sync (optional)</h3>
             <p>By default, your bookmarks, tags, collections and app data remain only on your device. We never see them.</p>
-            <p>If you choose to enable cloud sync, your organisational data is securely stored using Google Firebase Firestore. At that point, bookmarks, tags, collections and app data are synced to our servers and can be accessed by Lithe Studios for account recovery, backup, and troubleshooting purposes. Your video files are never uploaded to the cloud — only metadata is synced.</p>
+            <p>If you choose to enable cloud sync, your organisational data is securely stored using Google Firebase Firestore. At that point, bookmarks, tags, collections and app data are synced to our servers and can be accessed by Lithe Studios for account recovery, backup, and troubleshooting purposes. Your video files are never uploaded to the cloud — only metadata is synced, including each video's audio fingerprint (see <a href="#p-collect">What data we collect</a>).</p>
             <p><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google Firebase Privacy Policy →</a></p>
           </div>
           <div class="p-section" id="p-packs">
