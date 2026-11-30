@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Privacy and terms · Clipento</title>
+  <meta name="robots" content="noindex" />
+  <script>
+    // Old links: /legal/#privacy, #terms, #p-*, #t-*. Terms anchors go to /terms/, everything else to /privacy/.
+    var h = window.location.hash;
+    window.location.replace((/^#(terms|t-[\w-]+)$/.test(h) ? '/terms/' : '/privacy/') + (/^#(privacy|terms)$/.test(h) ? '' : h));
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=/privacy/" /></noscript>
+</head>
+<body><p><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></p></body>
+</html>
