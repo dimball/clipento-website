@@ -189,6 +189,9 @@ p { margin: 0; text-wrap: pretty; }
 .site-footer { border-top: 1px solid var(--surface); }
 .site-footer .wrap { padding-top: 48px; padding-bottom: 56px; display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; align-items: flex-start; }
 .foot-nav { display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px; }
+.social { display: flex; flex-wrap: wrap; gap: 18px; font-size: 14px; }
+.social a { color: var(--text2); text-decoration: none; }
+.social a:hover { color: var(--text); }
 
 /* Steps (teachers) */
 .steps { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px; }
