@@ -444,3 +444,14 @@ footer { background: var(--ink); padding: 60px 40px; }
 .v2-banner { position: fixed; left: 0; right: 0; bottom: 0; z-index: 200; padding: 12px 16px; text-align: center;
   background: var(--purple); color: var(--white); font-family: var(--sans); font-size: 15px; font-weight: 500; letter-spacing: .02em; }
 body { padding-bottom: 46px; }
+
+/* Subscription information */
+.price-table { overflow-x: auto; }
+.price-table table { width: 100%; border-collapse: collapse; font-size: 16px; color: var(--muted); }
+.price-table th, .price-table td { padding: 12px 12px 12px 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+.price-table th { font-weight: 600; color: var(--ink); }
+.price-table small { display: block; font-size: 13px; font-weight: 400; color: var(--muted); }
+.info-page { padding: 140px 0 80px; }
+.info-intro { font-size: 1.1rem; line-height: 1.7; color: var(--ink); margin-bottom: 44px; }
+.info-page h1 { font-family: var(--display); font-weight: 400; font-size: 3.2rem; letter-spacing: 0.04em; color: var(--ink); line-height: 1; margin-bottom: 12px; }
+.info-page .p-section p + ul, .info-page .p-section ul + p, .info-page .price-table, .info-page .price-table + p { margin-top: 14px; }
